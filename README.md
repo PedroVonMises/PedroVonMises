@@ -11,7 +11,7 @@
 
 **Disponível para projetos freelance e vagas em produto e engenharia web.**
 
-**[Conte seu projeto por e-mail](mailto:pedrocodetheworld@gmail.com?subject=Projeto%20para%20o%20Pedro)** · [Portfólio](https://pedrovonportfolio.vercel.app/pt/) · [LinkedIn](https://www.linkedin.com/in/pedro-augusto-programador/) · [English summary](#in-english)
+**[Conte seu projeto por e-mail](mailto:pedrocodetheworld@gmail.com?subject=Projeto%20para%20o%20Pedro)** · [Portfólio](https://pedrovonportfolio.vercel.app/pt/) · [English summary](#in-english)
 
 ## Projetos em destaque
 
@@ -63,7 +63,7 @@ O código destes projetos é fechado.
 
 Me conte o que você quer construir, o prazo e o que já existe.
 
-**[pedrocodetheworld@gmail.com](mailto:pedrocodetheworld@gmail.com?subject=Projeto%20para%20o%20Pedro)** · [LinkedIn](https://www.linkedin.com/in/pedro-augusto-programador/) · [Instagram](https://www.instagram.com/pedrovon.png/) · [YouTube](https://www.youtube.com/channel/UCnTT4xOUEmc8boiuiptxPsw)
+**[pedrocodetheworld@gmail.com](mailto:pedrocodetheworld@gmail.com?subject=Projeto%20para%20o%20Pedro)** · [Instagram](https://www.instagram.com/pedrovon.zip/) · [YouTube](https://www.youtube.com/channel/UCnTT4xOUEmc8boiuiptxPsw)
 
 ## In English
 
